@@ -1,0 +1,1 @@
+Levi walks through a radio studio with a Bible in his hand, looks at the camera, and says slowly in Spanish: "Do you have a church or an online radio station with a website? Bring your page to life with these completely free widgets: Psalm of the Day, Prayer of the Day, Bible Reading, and much more!"
