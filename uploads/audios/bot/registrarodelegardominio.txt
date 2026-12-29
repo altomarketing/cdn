@@ -1,0 +1,62 @@
+
+# ¿Qué es un dominio y cómo se conecta con una página web?  
+  
+Si ya tenés un dominio `.com` registrado en otra empresa, no necesitas comprar otro para contratar nuestro servicio de página web. Hay distintas formas de conectar ese dominio con nuestro hosting.  
+  
+## Primero: ¿qué es cada cosa?  
+  
+Imaginemos que una página web es una casa:  
+  
+- **Dominio:** es la dirección de esa casa, por ejemplo `miempresa.com`.  
+- **Hosting:** es el espacio fisico en un servidor donde se guardan los archivos de la página.  
+- **Página web:** seria como todo lo que esta dentro de tu casa: sus textos, imágenes, secciones y funcionalidades.  
+  
+## Las tres alternativas para usar tu dominio  
+  
+### 1. Transferir el dominio  
+  
+**Es lo Ideal si querés centralizar todos tus servicios con nosotros.**  
+  
+Transferir significa cambiar la empresa encargada de administrar el registro del dominio. Por ejemplo, si hoy tu dominio ya está registrado en otra empresa, podés transferirlo a nuestra empresa.  
+  
+¿Qué sucede?  
+  
+- El dominio pasa a ser administrado desde nuestra plataforma.  
+- Nosotros gestionamos su renovación y te ayudamos a manejarlo y delegarlo.  
+- Tenés el dominio y el hosting centralizados en un solo proveedor.  
+- No cambia el nombre del dominio ni perdés su identidad, el dominio sigue siendo tuyo.  
+  
+  
+### 2. Delegar el dominio  
+  
+**Ideal si querés conservar tu dominio en otra empresa.**  
+  
+Delegar significa indicarle al dominio que, aunque siga registrado y pagándose en la empresa donde lo compraste, puedes delegarlo que seria conectarlo o apuntarlo hacia con nuestros servidores para que funcione aqui.  
+  
+¿Qué sucede?  
+  
+- El dominio sigue registrado en tu empresa actual.  
+- Seguís pagando la renovación a esa empresa.  
+- Tu debes configurar los DNS dentro de esa empresa, para que el dominio funcione con nuestra página web. No lo hacemos nosotros, debes hacerlo tu.  
+  
+  
+### 3. Redireccionar el dominio  
+  
+Redireccionar significa que cuando alguien ingresa a un dominio, automáticamente es enviado a otra dirección web.  
+  
+Por ejemplo:  
+- Una persona ingresa a `miempresa.com` y El sistema la envía automáticamente a `miempresa.net` o a otra página.  
+  
+¿Para qué sirve?  
+- Enviar visitantes desde un dominio antiguo hacia uno nuevo o Evitar que un visitante llegue a una página que ya no utilizás.  
+  
+## ¿Qué recomendamos?  
+  
+Si ya tenés un dominio `.com` registrado en otra empresa, tenés dos posibilidades para trabajar. Transferir el dominio.** Es una buena alternativa si querés tener todo centralizado en un solo lugar y que nosotros nos encarguemos de la gestión y renovación del dominio.  
+  
+**o tambien puedes Delegar el dominio.** Si preferís mantener tu dominio en la empresa donde lo compraste, no hay ningún problema. Podés conservarlo allí y tu debes realizar la configuración necesaria para que funcione con nuestro hosting.  
+  
+No es obligatorio transferir el dominio para contratar nuestro hosting o sitios web, pero recomendable si eres no experto.  
+  
+**En resumen:** si estás conforme con la empresa donde registraste tu dominio, podés dejarlo allí y simplemente delegarlo. Si preferís tener todo centralizado y que nosotros nos ocupemos de las renovaciones, podés transferirlo.
+

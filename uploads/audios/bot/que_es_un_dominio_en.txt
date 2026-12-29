@@ -1,0 +1,36 @@
+What is a domain, and how does it connect to a website?
+
+If you already have a dot com domain registered with another company, you do not need to buy a new one to use our website service. There are different ways to connect that domain to our hosting.
+
+First, let's explain what each part is. Imagine that a website is a house.
+Your domain is the address of that house, for example, mycompany.com.
+Hosting is the physical space on a server where your website's files are stored.
+And the website itself is everything inside the house: your texts, images, sections, and features.
+
+Now, here are the three ways to use your domain.
+
+Option one: Transfer your domain.
+This is ideal if you want to keep all your services centralized with us.
+Transferring means changing the company in charge of managing your domain registration. For example, if your domain is currently registered with another provider, you can transfer it to our company.
+What happens when you transfer it?
+Your domain is managed directly from our platform. We take care of its renewal and help you manage and configure it. You keep both your domain and your hosting centralized with a single provider. And your domain name does not change and you never lose its identity — the domain remains yours.
+
+Option two: Delegate your domain.
+This is ideal if you want to keep your domain with another company.
+Delegating means telling your domain that, even though it remains registered and paid for with the company where you bought it, it should point and connect to our servers so it works here.
+What happens when you delegate it?
+Your domain stays registered with your current provider, and you continue paying the renewal to them. You will need to configure the DNS settings inside that provider's panel so the domain works with our website. We do not make that change for you; you need to configure it yourself.
+
+Option three: Redirect your domain.
+Redirecting means that when someone visits a domain, they are automatically sent to another web address.
+For example, a visitor types mycompany.com, and the system automatically sends them to mycompany.net or to another webpage.
+What is this useful for? It helps you send visitors from an old domain to a new one, or prevent visitors from landing on a page you no longer use.
+
+So, what do we recommend?
+If you already have a dot com domain registered with another company, you have two main options.
+You can transfer the domain, which is a great choice if you want everything centralized in one place and want us to handle domain management and renewals.
+Or you can delegate the domain. If you prefer to keep your domain with the company where you bought it, that is completely fine — you can leave it there and handle the DNS setup needed to connect it to our hosting.
+
+Transferring your domain is not required to hire our hosting or website services, though we do recommend it if you are not an expert.
+
+In summary: if you are happy with the company where you registered your domain, you can keep it there and simply delegate it. If you prefer to have everything centralized and let us handle renewals, you can transfer it.
